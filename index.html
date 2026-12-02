@@ -1502,7 +1502,7 @@ button.pray-loc{background:none;border:none;font-family:var(--f-ui)}
     </details>
     <details class="doc">
       <summary>سجل الإصدار</summary>
-            <div class="body"><b>v3.43.0</b> — بناءٌ علىَ بطاقتي التشخيصِ الحقيقيَّتينِ: <b>(١) خمسُ مساراتٍ لجوجلَ</b> عبرَ نطاقاتِ API البديلةِ (googleapis وclients5 — النطاقاتُ التي لا تُحجبُ عادةً حينَ يُحجبُ نطاقُ «ترجمةِ جوجلَ») بترتيبٍ ذكيٍّ يجرِّبُ الأرجحَ أولاً؛ <b>(٢) ترقيعُ نطقِ الآيفونِ</b>: رفعةُ صوتٍ صامتةٍ قبلَ كلِّ نطقٍ آليٍّ تعيدُ فتحَ جلسةِ الصوتِ، وخدعتا pause/resume ومِزمعُ استئنافٍ لعلتَيِ iOS الشهيرتَينِ — لينطقَ صوتُ «Majed» الرجاليُّ الموجودُ فيَ جهازكَ؛ <b>(٣) ذاكرةُ المحركِ الفائزِ</b>: حينَ يفوزُ صوتُ الجهازِ يصيرُ هوَ المسارَ الفوريَّ فيَ الجلسةِ بلاْ انتظارِ المحركاتِ المحجوبةِ، والإشعارُ مرةً واحدةً فقط؛ <b>(٤) الفاحصُ يجرِّبُ المساراتِ الخمسَ</b> فتظهرَ فيَ البطاقةِ أيُّها يعملُ علىَ شبكتِكَ حصراً.</div>\n      <div class="body"><b>v3.42.0</b> — <b>(١) فاحصُ صوتٍ داخلَ التطبيقِ</b> — زرُّ «شخّصْ الآنَ» فيَ إعداداتِ نورَ وأمرُ «شخص الصوت» فيَ الحوارِ: يجرِّبُ علىَ جهازكَ الحقيقيِّ طبقةً طبقةَ (أصواتُ العربيةِ ← نطقُ الجهازِ ← جوجلُ بمساريْها tw-ob وgtx ← محركُ Edge ← السلسلةُ الكاملةُ المسموعةُ) ثمَّ يعرضُ بطاقةَ النتائجِ بعلاماتِ ✓/✗ لترسلَها لي فأعالجُ بدقةٍ دونَ تخمينٍ؛ <b>(٢) سلسلةٌ أتحمَّلَ</b>: جوجلُ tw-ob ← gtx البديلةِ ← Edge ← Groq ← Gemini ← جهازُكَ، معَ إعادةِ محاولةِ التشغيلِ مرةً عندَ الرفضِ (يشيعُ فيَ iOS بعدَ القفلِ)، وزوالُ البوابةِ الصارمةِ التي كانتْ تتجاوزُ السلسلةَ الشبكيةَ كلَّها إنْ لمْ يُضبطْ قفلُ اللمسةِ؛ <b>(٣) صوتُ الجهازِ الاحتياطيُّ يعرفُ الجنسَ الآنَ</b>: صوتٌ أنثويٌّ لمستخدمٍ رجاليٍّ يُغوَّرُ عميقاً (pitch ٠٫٧٢) — فلا يبقى «النسائيُّ الدائمُ» حتىْ عندَ تعذرِ الشبكةِ، والعكسُ للنسائيَّةِ؛ <b>(٤) شفافيةٌ</b>: عندَ سقوطِ السلسلةِ لصوتِ الجهازِ يظهرُ إشعارٌ لطيفٌ يخبرُكَ بأيِّ محركٍ نطقَ فعلاً.</div>\n      <div class="body"><b>v3.41.0</b> — <b>(١) الصوتُ يعملُ أخيراً في كلِّ الأجهزةِ</b>: صوتُ جوجلِ العصبيُّ أصبحَ أولىَ السلسلةِ للجميعِ (هوَ المحركُ المُثبَتُ العملَ علىَ أجهزتِكَ — فوريٌّ بلاْ WebSocket وبلاْ مفتاحٍ)، وللنبرةِ الرجاليةِ تُغوَّرُ النبرةُ عميقاً بتقنيةِ تعطيلِ حفظِ النبرةِ عبرَ عنصرِ الصوتِ نفسِهِ (preservesPitch=false) — فصوتٌ واضحٌ عميقُ الطابعِ يبدأُ خلالَ ثوانٍ، ثمَّ Edge ثمَّ المفاتيحُ ثمَّ جهازُكَ المثبَّتُ؛ <b>والأهمُّ</b>: النبرةُ رجاليٌّ/نسائيٌّ وسرعةُ القراءةِ الآنَ تؤثّرانِ فيَ الصوتِ الشبكيِّ نفسِهِ فعلاً (كانتا لا تُمسَّانِ)، وزرُّ «استمعْ» يجسِّدُ كلَّ تغييرٍ فوراً؛ <b>(٢) شاشةُ الآيفونِ أثناءَ الكتابةِ — حلٌّ جذريٌّ</b>: طالما فُتحتِ الساحةُ تُخفى كلُّ شاشاتِ التطبيقِ إخفاءً تاماً فمستحيلٌ أنْ يظهرَ خلفَها شيءٌ مهما انزلقَ الإطارُ البصريُّ، معَ حلقةِ استقرارٍ علىَ ١٤ إطاراً بعدَ كلِّ تركيزٍ تلاحقُ حركةَ اللوحةِ المتدرجةَ؛ <b>(٣) «شريكُ نورَ» قسماً كاملاً كَبقيةِ الإعداداتِ</b>: ترويسةُ قسمٍ ثمَّ التفعيلُ والتعطيلُ ثمَّ الحوارُ والصوتُ ثمَّ العقلُ السحابيُّ والمفاتيحُ ثمَّ الذاكرةُ والصمتُ؛ <b>(٤) حُذفتِ الأزرارُ الأربعةُ منَ أسفلِ الحوارِ</b> (أعد آخرَ جوابٍ/التفصيلُ/احجزْ موعداً/مواعيدي) — والاقتراحُ يبقى ضمنَ الحوارِ نفسِهِ؛ <b>(٥) اهتزازٌ خفيفٌ</b> عندَ الإرسالِ والردِّ والرقائقِ عبرَ إعدادِ الاهتزازِ الأصليِّ للتطبيقِ؛ وtheme-color موحَّدٌ أصلاً (#071711).</div>
+            <div class="body"><b>v3.44.0</b> — الحلُّ الجديدُ الكليُّ للعقبةِ: <b>(١) بوابةٌ وسيطةٌ تكسرُ الحجبَ</b>: صارَ التطبيقُ يطلبُ صوتَ جوجلَ العربيةَ منْ خادمٍ وسيطٍ يجلبُهُ منْ خوادمِهِ هوَ ثمَّ يسلّمكَ الملفَّ جاهزاً — فحجبُ شبكتِكَ لنقطةِ جوجلَ (رمزُ 4) لا يمسُّهُ إطلاقاً، ومُتحقَّقٌ يعملُ منَ الطلبِ حتىْ الملفِّ القابلِ للتشغيلِ، وصارَ أولَ مساراتِ الشبكةِ، ويُمغوَّرُ رجاليَّاً لمستخدمِهِ كما السابقُ؛ <b>(٢) تذكرةُ المسارِ الفائزِ</b>: أولُ فوزٍ يُثبّتُ المحركَ فيَ الجلسةِ فيصيرُ الردُّ التاليُّ فورياً بلاْ أيِّ انتظارٍ؛ <b>(٣) عزْمُ صوتِ الآيفونِ</b>: رفعةٌ بنغمةٍ حقيقيةٍ (وليستْ صمتاً بلاْ عيّناتٍ — هذا كانَ سببَ بقاءِ الجلسةِ مغلقةً)، ونطقُ القفلِ بعلامةِ وقفٍ حقيقيةٍ، ومحاولةٌ ثانيةٌ تلقائيةٌ إنْ ابتلعَ iOS النداءَ الأولَ، وإنْ بقيتِ الصمتُ ذكّركَ بفحصِ زرِّ الجرسِ الجانبيِّ ومستوى الصوتِ؛ <b>(٤) الفاحصُ يعرضُ البوابةَ الوسيطةَ</b> ضمنَ البطاقةِ لترى نجاحَها علىَ جهازكَ بنفسكَ.</div>\n      <div class="body"><b>v3.43.0</b> — بناءٌ علىَ بطاقتي التشخيصِ الحقيقيَّتينِ: <b>(١) خمسُ مساراتٍ لجوجلَ</b> عبرَ نطاقاتِ API البديلةِ (googleapis وclients5 — النطاقاتُ التي لا تُحجبُ عادةً حينَ يُحجبُ نطاقُ «ترجمةِ جوجلَ») بترتيبٍ ذكيٍّ يجرِّبُ الأرجحَ أولاً؛ <b>(٢) ترقيعُ نطقِ الآيفونِ</b>: رفعةُ صوتٍ صامتةٍ قبلَ كلِّ نطقٍ آليٍّ تعيدُ فتحَ جلسةِ الصوتِ، وخدعتا pause/resume ومِزمعُ استئنافٍ لعلتَيِ iOS الشهيرتَينِ — لينطقَ صوتُ «Majed» الرجاليُّ الموجودُ فيَ جهازكَ؛ <b>(٣) ذاكرةُ المحركِ الفائزِ</b>: حينَ يفوزُ صوتُ الجهازِ يصيرُ هوَ المسارَ الفوريَّ فيَ الجلسةِ بلاْ انتظارِ المحركاتِ المحجوبةِ، والإشعارُ مرةً واحدةً فقط؛ <b>(٤) الفاحصُ يجرِّبُ المساراتِ الخمسَ</b> فتظهرَ فيَ البطاقةِ أيُّها يعملُ علىَ شبكتِكَ حصراً.</div>\n      <div class="body"><b>v3.42.0</b> — <b>(١) فاحصُ صوتٍ داخلَ التطبيقِ</b> — زرُّ «شخّصْ الآنَ» فيَ إعداداتِ نورَ وأمرُ «شخص الصوت» فيَ الحوارِ: يجرِّبُ علىَ جهازكَ الحقيقيِّ طبقةً طبقةَ (أصواتُ العربيةِ ← نطقُ الجهازِ ← جوجلُ بمساريْها tw-ob وgtx ← محركُ Edge ← السلسلةُ الكاملةُ المسموعةُ) ثمَّ يعرضُ بطاقةَ النتائجِ بعلاماتِ ✓/✗ لترسلَها لي فأعالجُ بدقةٍ دونَ تخمينٍ؛ <b>(٢) سلسلةٌ أتحمَّلَ</b>: جوجلُ tw-ob ← gtx البديلةِ ← Edge ← Groq ← Gemini ← جهازُكَ، معَ إعادةِ محاولةِ التشغيلِ مرةً عندَ الرفضِ (يشيعُ فيَ iOS بعدَ القفلِ)، وزوالُ البوابةِ الصارمةِ التي كانتْ تتجاوزُ السلسلةَ الشبكيةَ كلَّها إنْ لمْ يُضبطْ قفلُ اللمسةِ؛ <b>(٣) صوتُ الجهازِ الاحتياطيُّ يعرفُ الجنسَ الآنَ</b>: صوتٌ أنثويٌّ لمستخدمٍ رجاليٍّ يُغوَّرُ عميقاً (pitch ٠٫٧٢) — فلا يبقى «النسائيُّ الدائمُ» حتىْ عندَ تعذرِ الشبكةِ، والعكسُ للنسائيَّةِ؛ <b>(٤) شفافيةٌ</b>: عندَ سقوطِ السلسلةِ لصوتِ الجهازِ يظهرُ إشعارٌ لطيفٌ يخبرُكَ بأيِّ محركٍ نطقَ فعلاً.</div>\n      <div class="body"><b>v3.41.0</b> — <b>(١) الصوتُ يعملُ أخيراً في كلِّ الأجهزةِ</b>: صوتُ جوجلِ العصبيُّ أصبحَ أولىَ السلسلةِ للجميعِ (هوَ المحركُ المُثبَتُ العملَ علىَ أجهزتِكَ — فوريٌّ بلاْ WebSocket وبلاْ مفتاحٍ)، وللنبرةِ الرجاليةِ تُغوَّرُ النبرةُ عميقاً بتقنيةِ تعطيلِ حفظِ النبرةِ عبرَ عنصرِ الصوتِ نفسِهِ (preservesPitch=false) — فصوتٌ واضحٌ عميقُ الطابعِ يبدأُ خلالَ ثوانٍ، ثمَّ Edge ثمَّ المفاتيحُ ثمَّ جهازُكَ المثبَّتُ؛ <b>والأهمُّ</b>: النبرةُ رجاليٌّ/نسائيٌّ وسرعةُ القراءةِ الآنَ تؤثّرانِ فيَ الصوتِ الشبكيِّ نفسِهِ فعلاً (كانتا لا تُمسَّانِ)، وزرُّ «استمعْ» يجسِّدُ كلَّ تغييرٍ فوراً؛ <b>(٢) شاشةُ الآيفونِ أثناءَ الكتابةِ — حلٌّ جذريٌّ</b>: طالما فُتحتِ الساحةُ تُخفى كلُّ شاشاتِ التطبيقِ إخفاءً تاماً فمستحيلٌ أنْ يظهرَ خلفَها شيءٌ مهما انزلقَ الإطارُ البصريُّ، معَ حلقةِ استقرارٍ علىَ ١٤ إطاراً بعدَ كلِّ تركيزٍ تلاحقُ حركةَ اللوحةِ المتدرجةَ؛ <b>(٣) «شريكُ نورَ» قسماً كاملاً كَبقيةِ الإعداداتِ</b>: ترويسةُ قسمٍ ثمَّ التفعيلُ والتعطيلُ ثمَّ الحوارُ والصوتُ ثمَّ العقلُ السحابيُّ والمفاتيحُ ثمَّ الذاكرةُ والصمتُ؛ <b>(٤) حُذفتِ الأزرارُ الأربعةُ منَ أسفلِ الحوارِ</b> (أعد آخرَ جوابٍ/التفصيلُ/احجزْ موعداً/مواعيدي) — والاقتراحُ يبقى ضمنَ الحوارِ نفسِهِ؛ <b>(٥) اهتزازٌ خفيفٌ</b> عندَ الإرسالِ والردِّ والرقائقِ عبرَ إعدادِ الاهتزازِ الأصليِّ للتطبيقِ؛ وtheme-color موحَّدٌ أصلاً (#071711).</div>
       <div class="body"><b>v3.40.0</b> — <b>(١) صوتُ المحركاتِ يعملُ الآنَ فعلاً</b>: رمزُ Sec-MS-GEC ببصمةِ SHA-256 المرجعيةِ الصحيحةِ (كانَ مشوَّهاً فيرفضُهُ الخادمُ فتصمتُ المحركاتُ أبداً)، ومهلٌ أسرعُ (Edge ‏٥ث / الشبكةُ ٧ث / المراقبُ ٦٫٥ث) فلا انتظاراً طويلاً للردِّ؛ <b>(٢) صوتُ جهازِكَ يبقى صوتَكَ</b>: يُعادُ تثبيتُهُ قبلَ كلِّ جملةٍ (كانَ يفلتُ بعدَ المايكِ أوْ فئَ منَ الذاكرةِ فيعودُ الصوتُ الآليُّ المتقطِّعُ — مرجعُ الكلامِ محفوظٌ الآنَ ضدُّ حذفِ iOS)، وتُستعادُ جلسةُ الصوتِ تلقائياً بعدَ الميكروفونِ، وتُفضَّلُ النسخةُ المحسَّنةُ عندِ تشابهِ الأسماءِ؛ <b>(٣) لا تداخلاتِ</b>: كلُّ قراءةٍ جديدةٍ تُسكِتُ ما قبلَها أولاً؛ <b>(٤) فكُّ قفلِ الصوتِ الشبكيِّ في iOS</b> (سياسةُ التشغيلِ التلقائيِّ كانتْ تصمتُ المحركاتَ)؛ <b>(٥) الشاشةُ أثناءَ الكتابةِ</b>: الساحةُ تلتصقُ بالمساحةِ المرئيةِ الفعليةِ (الإطارُ البصريُّ) فانحسارُ لوحةِ الآيفونَ لا يكشفُ شاشةَ التطبيقِ خلفَها؛ <b>(٦) مفتاحُ «شريكِ نورَ»</b> بأسلوبِ الشكلِ العامِ الموحَّدِ (مسارٌ ذهبيٌّ متدرجٌ كالمقاطعِ).</div>
       <div class="body"><b>v3.39.0</b> — <b>(١) ضبطُ الصوتِ باحترافيةٍ</b>: السلسلةُ الفاخرةُ صارتْ ثابتةَ الجنسِ كلُّها (رجالي: Hamed→Ahmad→Charon→جهازُكَ / نسائي: جوجل→Zariyah→Salma→Kore→جهازُكَ) فلا يقلَّبُ الصوتُ بينَ رجلٍ وامرأةٍ، وصوتُ جهازِكَ يُثبَّتُ بالاسمِ ولهُ منتقيٌ في الإعداداتِ تختارُ منهُ باللمسةِ معَ عيّنةٍ صوتيةٍ، وتكرارٌ داخليٌّ منظَّفٌ، ومقاطعُ قراءةٍ أكبرَ (تقطيعٌ أقلُّ علىَ الآيفونِ)؛ <b>(٢) الإعداداتُ بروحِ بقيةِ الأقسامِ</b>: الصفوفُ والأزرارُ والحقولُ بأسلوبِ إعداداتِ التطبيقِ نفسِهِ (صفٌّ موحَّدٌ، مقاطعٌ مغلقةٌ بالذهبِ النشيطةِ، حقولٌ بنمطِ الحقولِ الموحَّدِ، عناوينُ بلونِ الأقسامِ) وبُنيتْ قاعدةٌ ثابتةٌ: كلُّ زرٍّ جديدٍ يُصاغُ بأسلوبِ الأزرارِ الموحَّدِ؛ <b>(٣) رقائقُ الحوارِ</b> صارتْ شبكةً مرتّبةً (٢×٢ في الجوّالِ) بأسلوبِ شريطِ الإدخالِ؛ <b>(٤) لغزُ الآيفونِ</b>: لمْ تكنْ شاشاتٌ متعددةً — بل كانَ جسمُ الصفحةِ خلفَ الساحةِ قابلَ للانزلاقِ عندَ ظهورِ اللوحةِ؛ الآنَ الجسمُ يُقفَلُ عندَ الفتحِ ويُفَكُّ عندَ الخروجِ بارجاعِ مكانِ التمريرِ، وارتفاعُ الساحةِ يتبعُ المساحةَ المرئيةَ الفعليةَ فوقَ اللوحةِ فمربعُ الحوارِ يبقى أمامَكَ دائماً.</div>
       <div class="body"><b>v3.38.0</b> — <b>(١) إصلاحُ مسحِ المفتاحِ عندَ الحفظِ الثانيِ</b>: كلُّ حقلٍ بمفاتيحِهِ ثلاثةُ أوامرَ: «حفظٌ» (لا يقبلُ الفارغَ أبدًا فلا يُمسَحُ المفتاحُ عرضًا) و«تراجعٌ» (يُرجعُ الحقلَ إلىَ المحفوظِ) و«مسحٌ» (بتأكيدٍ «متأكّد؟») — والحقلُ يُمتلأُ بالمفتاحِ المحفوظِ تلقائيًّا وحالتهُ «محفوظٌ ····آخرُ ٤»؛ <b>(٢) حقولٌ وأزرارٌ أكبرَ وأعمليّةٌ</b>: الحقولُ مكدسةٌ بعرضِ كاملٍ بارتفاعِ ٤٨ بكسلًا، أزرارُ المقاطعِ ٤٢ بكسلًا، حقلُ الحوارِ ٥٠ بكسلًا والساحةُ أفسحُ؛ <b>(٣) الترحيبُ بالاسمِ</b> منَ إعداداتِ التطبيقِ (بقراءةٍ مباشرةٍ منَ مخزونِهِ) وبدونِ اسمٍ فـ«يا صاحبَ نورِ» بدلَ «أيها القارئ»؛ <b>(٤) ردُّ الشكرِ بسيطٌ ثابتٌ</b>: «حفظك الله واجعل دائمًا ذكر الله رفيقك»؛ <b>(٥) أفكارُ المديرِ الرقميِّ المنفَّذةُ</b>: الردُّ الصوتيُّ القصيرُ (أولُ ~٤ جملٍ ثمْ «قل التفصيلُ») وأمرُ «التفصيلُ»، «أعدْ آخرَ جوابٍ»، رقائقُ إجراءاتٍ سريعةٌ (أعدْ/التفصيلُ/احجزْ موعداً/مواعيدي)، سرعةُ القراءةِ ثلاثُ درجاتٍ تضبطُ كلَّ المحركاتِ، نافذةُ سياقٍ ١٢ رسالةً، وثباتُ الردودِ temperature ٠٫٥.</div>
@@ -11614,16 +11614,30 @@ function nrEdgeTTS(text,voice,ok,err){
     ws.onclose=function(){if(!done)fin();};
   }catch(e){err();}}
 /* ── نبرةُ جوجلِ العالميةُ (بلا مفتاحٍ — تعملُ في كلِّ المتصفحاتِ عبرَ عنصرِ الصوتِ بلا CORSِ) ── */
-function nrGTTS(t,gok,gerr,male,client,host){
-  var parts=String(t).replace(/([.!؟?…؛])\s+/g,'$1\n').split(/\n+/),segs=[],cur='';
+function nrSegs(t){var parts=String(t).replace(/([.!؟?…؛])\s+/g,'$1\n').split(/\n+/),segs=[],cur='';
   for(var i=0;i<parts.length;i++){var s=parts[i].trim();if(!s)continue;
     if(s.length>190){var w=s.split(' ');for(var j=0;j<w.length;j++){if((cur+' '+w[j]).length>180&&cur){segs.push(cur);cur=w[j];}else cur=cur?cur+' '+w[j]:w[j];}if(cur){segs.push(cur);cur='';}}
     else{if((cur+' '+s).length>185&&cur){segs.push(cur);cur=s;}else cur=cur?cur+' '+s:s;}}
-  if(cur)segs.push(cur);
+  if(cur)segs.push(cur);return segs;}
+/* البوابةُ الوسيطةُ: خادمُ SoundOfText يجلِبُ صوتَ جوجلَ منْ خوادمِهِ هوَ فيتجاوزُ حجبَ الشبكاتِ المحليةِ */
+function nrSOT(t2,ok,err){
+  try{var segs=nrSegs(t2);if(!segs.length){err();return;}
+    var urls=[],fin=false,i3=0;
+    function nxt(){if(i3>=segs.length||urls.length>=6){if(urls.length)ok(urls);else err();return;}
+      fetch('https://api.soundoftext.com/sounds',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({data:{text:segs[i3++],voice:'ar-AE'}})})
+        .then(function(r){return r.json();})
+        .then(function(j){if(fin)return;if(!j||!j.id)throw 0;return fetch('https://api.soundoftext.com/sounds/'+j.id).then(function(r){return r.json();});})
+        .then(function(k){if(fin)return;if(!k||k.status!=='Done'||!k.location)throw 0;urls.push(k.location);nxt();})
+        .catch(function(){if(fin)return;if(urls.length)ok(urls);else err();});}
+    nxt();
+    setTimeout(function(){if(!fin){fin=true;if(urls.length)ok(urls);else err();}},11000);
+  }catch(_){err();}}
+function nrGTTS(t,gok,gerr,male,client,host){
+  var segs=nrSegs(t);
   if(!segs.length){gerr();return;}
   var urls=[];for(var i2=0;i2<segs.length&&i2<12;i2++)urls.push('https://'+(host||'translate.google.com')+'/translate_tts?ie=UTF-8&q='+encodeURIComponent(segs[i2])+'&tl=ar&client='+(client||'tw-ob'));
   gok(urls);}
-function nrPlaySeq(urls,alt,male){
+function nrPlaySeq(urls,alt,male,tag){
   try{
     if(!urls||!urls.length){if(alt)nrSpeakDevice(alt);return;}
     var seq=NR_SEQ=(NR_SEQ||0)+1,i=0;
@@ -11634,30 +11648,30 @@ function nrPlaySeq(urls,alt,male){
       if(male){try{a.preservesPitch=false;a.webkitPreservesPitch=false;a.mozPreservesPitch=false;
         a.playbackRate=Math.max(.72,Math.min(1.02,(NR_RATE||.95)*.85));}catch(_){a.playbackRate=NR_RATE;}}
       else a.playbackRate=NR_RATE;
-      a.onplaying=function(){try{NR_WON=NR_LASTWON=male?'gtts-m':'gtts-f';}catch(_){}try{ROOT.classList.add('speak');}catch(_){}voiceState('speak');};
+      a.onplaying=function(){try{NR_WON=NR_LASTWON=tag||(male?'gtts-m':'gtts-f');}catch(_){}try{ROOT.classList.add('speak');}catch(_){}voiceState('speak');};
       a.onended=function(){setTimeout(next,40);};
       a.onerror=function(){if(NR_AU===a)NR_AU=null;try{ROOT.classList.remove('speak');}catch(_){}voiceState('idle');if(alt)nrSpeakDevice(alt);};
       a.play().catch(function(){setTimeout(function(){if(seq!==NR_SEQ||NR_AU!==a)return;var p2=a.play();if(p2&&p2.catch)p2.catch(function(){if(NR_AU===a)NR_AU=null;try{ROOT.classList.remove('speak');}catch(_){}voiceState('idle');if(alt)nrSpeakDevice(alt);});},260);});}
     next();
   }catch(_){if(alt)nrSpeakDevice(alt);}}
 
-/* ── فاحصُ الصوتِ v2: يجرِّبُ كلَّ طبقةٍ علىَ جهازِ المستخدمِ ويكشفُ أينَ يتعطَّلُ — بلاْ تخمينٍ ── */
+/* ── فاحصُ الصوتِ v3: يجرِّبُ كلَّ طبقةٍ علىَ جهازِ المستخدمِ ويكشفُ أينَ يتعطَّلُ — بلاْ تخمينٍ ── */
 function nrVoiceDiag(){
   function add(ok,label,detail){return '<div style="display:flex;gap:9px;align-items:flex-start;padding:4px 0;border-bottom:1px solid var(--line)"><b style="color:'+(ok?'#7fc79a':'#d99a6c')+';flex:none;width:1.3em">'+(ok?'✓':'✗')+'</b><span style="flex:1"><b>'+label+'</b>'+(detail?' — <span style="color:var(--muted)">'+detail+'</span>':'')+'</span></div>';}
   try{var RSA=document.getElementById('nrsa');if(RSA&&!RSA.classList.contains('on'))openArena();}catch(_){}
   try{nrStopAll();}catch(_){}
-  nur('<div style="font-weight:700;color:var(--gold)">✦ بطاقةُ تشخيصِ الصوتِ</div><div style="color:var(--muted);margin-top:2px">جارٍ الفحصُ علىَ جهازِكَ الآنَ — ستسمعُ تجربتينِ مسموعتينِ وسيظهرُ التقريرُ بعدَ لحظاتٍ…</div>',true);
+  nur('<div style="font-weight:700;color:var(--gold)">✦ بطاقةُ تشخيصِ الصوتِ</div><div style="color:var(--muted);margin-top:2px">جارٍ الفحصُ علىَ جهازِكَ الآنَ — ستسمعُ تجربةً مسموعةً (وربماْ ثانيةً تلقائيةً) وسيظهرُ التقريرُ بعدَ لحظاتٍ…</div>',true);
   var isIOS=/iP(hone|ad|od)/.test(navigator.userAgent),isAnd=/Android/.test(navigator.userAgent);
   var brk=isAnd?(/; wv\)/.test(navigator.userAgent)?'WebView':/Chrome/.test(navigator.userAgent)?'Chrome':'متصفحٌ أصلي'):(isIOS?(/CriOS/.test(navigator.userAgent)?'Chrome-iOS':/FxiOS/.test(navigator.userAgent)?'Firefox-iOS':'Safari'):'حاسوبٌ');
   var GP=[['tw-ob','translate.googleapis.com','جوجلُ (API — الأرجحُ علىَ الشبكاتِ المقيدةِ)'],['tw-ob','translate.google.com','جوجلُ (الكلاسيكِ)'],['gtx','translate.googleapis.com','جوجلُ (gtx — API)'],['tw-ob','clients5.google.com','جوجلُ (clients5)'],['gtx','translate.google.com','جوجلُ (gtx — الكلاسيكِ)']];
-  var ctx={ar:[],dev:'',g:[],edge:'',won:'-'};
+  var ctx={ar:[],dev:'',g:[],sot:'',edge:'',won:'-'};
   var p=Promise.resolve();
   p=p.then(function(){return new Promise(function(res){
     try{if(!window.speechSynthesis){res();return;}
       function grab(){try{var vs=speechSynthesis.getVoices()||[];ctx.ar=vs.filter(function(v){return /^ar/i.test(v.lang||'');});}catch(_){}}
       grab();speechSynthesis.onvoiceschanged=grab;setTimeout(function(){grab();res();},1600);
     }catch(_){res();}});});
-  /* ٢) نطقُ الجهازِ عبرَ المسارِ المُصلَحَ نفسِهِ (رفعةُ الصمتِ فيَ iOS) — مسموعٌ */
+  /* ٢) نطقُ الجهازِ عبرَ مسارِ الترقيعِ (رفعةٌ بنغمةٍ حقيقيةٍ) — معَ محاولةٍ ثانيةٍ تلقائيةٍ */
   p=p.then(function(){return new Promise(function(res){
     try{var u=new SpeechSynthesisUtterance('تجربةُ صوتِ الجهازِ');
       var v=nrVoiceResolve();if(v){u.voice=v;u.lang=v.lang;}
@@ -11666,7 +11680,11 @@ function nrVoiceDiag(){
       u.onend=function(){if(!fin){fin=true;ctx.dev=(v?v.name:'الافتراضي')+(GG==='m'&&VG==='f'?' — أنثويٌّ مُغوَّرٌ رجاليَّاً':'');res();}};
       u.onerror=function(){if(!fin){fin=true;ctx.dev='خطأُ نطقِ '+(v?v.name:'الافتراضي');res();}};
       nrBump(function(){try{speechSynthesis.speak(u);}catch(e){if(!fin){fin=true;ctx.dev='استثناءُ '+e;res();}}});
-      setTimeout(function(){if(!fin){fin=true;ctx.dev='صمتٌ تامٌّ — الجهازُ لا ينطقُ';try{speechSynthesis.cancel();}catch(_){}res();}},6500);
+      setTimeout(function(){if(!fin){try{speechSynthesis.cancel();}catch(_){}
+        var u2=new SpeechSynthesisUtterance('تجربةٌ ثانيةٌ');if(v){u2.voice=v;u2.lang=v.lang;}u2.pitch=u.pitch;u2.volume=1;
+        u2.onend=u2.onerror=function(){if(!fin){fin=true;ctx.dev=(v?v.name:'الافتراضي')+' — نجحتْ فيَ المحاولةِ الثانيةِ';res();}};
+        nrBump(function(){try{speechSynthesis.speak(u2);}catch(e2){}});
+        setTimeout(function(){if(!fin){fin=true;ctx.dev='صمتٌ تامٌّ — تأكّدْ منَ زرِّ الجرسِ الجانبيِّ (غيرِ الصامتِ) ومستوى الصوتِ ثمَ أعدِ الفحصَ';try{speechSynthesis.cancel();}catch(_){}res();}},5000);}},6500);
     }catch(e){ctx.dev='استثناءُ '+e;res();}});});
   /* ٣) مساراتُ جوجلَ الخمسِ (فحصُ جارٍ بلاْ عزفٍ) */
   function gProbe(client,host){return new Promise(function(res){
@@ -11676,20 +11694,25 @@ function nrVoiceDiag(){
       a.addEventListener('error',function(){if(fin)return;fin=true;clearTimeout(t0);res(a.error?('رمزُ '+a.error.code):'رفضٌ');});
       a.load();}catch(e){res('استثناءٌ');}});}
   GP.forEach(function(pr){p=p.then(function(){return gProbe(pr[0],pr[1]);}).then(function(e){ctx.g.push([pr[2],e]);});});
-  /* ٤) محركُ Edge العصبيِّ */
+  /* ٤) البوابةُ الوسيطةُ — تجلبُ صوتَ جوجلَ منْ خوادمِها فتتجاوزُ حجبَ الشبكةِ */
+  p=p.then(function(){return new Promise(function(res){
+    var fin=false;var t0=setTimeout(function(){if(!fin){fin=true;ctx.sot='انتهتِ المهلةُ';res();}},10000);
+    try{nrSOT('فحصٌ سريعٌ',function(u){if(fin)return;fin=true;clearTimeout(t0);ctx.sot='';try{NRDBG.stop();}catch(_){}res();},function(){if(fin)return;fin=true;clearTimeout(t0);ctx.sot='رفضٌ أوْ تعطُّلٌ';res();});}
+    catch(e){if(!fin){fin=true;clearTimeout(t0);ctx.sot='استثناءٌ';res();}}});});
+  /* ٥) محركُ Edge العصبيِّ */
   p=p.then(function(){return new Promise(function(res){
     if(!window.WebSocket){ctx.edge='لا WebSocketَ فيَ هذا المحركِ';res();return;}
     var fin=false;var t0=setTimeout(function(){if(!fin){fin=true;ctx.edge='انتهتِ المهلةُ — ربما حجبٌ';res();}},7000);
     try{nrEdgeTTS('مرحبا',stGet('nrVoiceG','m')==='f'?'ar-SA-ZariyahNeural':'ar-SA-HamedNeural',function(u){if(fin)return;fin=true;clearTimeout(t0);ctx.edge='';try{NRDBG.stop();}catch(_){}res();},function(){if(fin)return;fin=true;clearTimeout(t0);ctx.edge='رفضُ الاتصالِ';res();});}
     catch(e){if(!fin){fin=true;clearTimeout(t0);ctx.edge='استثناءٌ';res();}}});});
-  /* ٥) السلسلةُ الكاملةُ كما تعملُ فيَ الردِّ (مسموعٌ) */
+  /* ٦) السلسلةُ الكاملةُ كما تعملُ فيَ الردِّ (مسموعٌ) */
   p=p.then(function(){return new Promise(function(res){
     try{NR_WON='-';NR_LASTWON='';nrSpeakPrem('وهذهِ نبرةُ نورَ الآنَ منَ جهازِكَ');}catch(_){}
     var iv=setInterval(function(){if(NR_WON!=='-'){clearInterval(iv);ctx.won=NR_WON;res();}},200);
-    setTimeout(function(){clearInterval(iv);ctx.won=NR_WON;res();},9000);});});
+    setTimeout(function(){clearInterval(iv);ctx.won=NR_WON;res();},16000);});});
   /* التقريرُ */
   p=p.then(function(){
-    var WONMAP={'gtts-m':'جوجلُ — مُغوَّرةٌ رجاليَّاً (السلسلةُ تعملُ ✓)','gtts-f':'جوجلُ — طبيعيةٌ نسائيَّاً (السلسلةُ تعملُ ✓)','edge':'محركُ Edge العصبيُّ (السلسلةُ تعملُ ✓)','groq':'Groq (السلسلةُ تعملُ ✓)','gem':'Gemini (السلسلةُ تعملُ ✓)','device':'صوتُ جهازِكَ نطقَ فعلاً ✓ — الشبكيُّ محجوبٌ علىَ شبكتِكَ','-':'لمْ ينطقْ شيءٌ إطلاقًا — انظرْ للأسطرِ المعلَّمةِ ✗'};
+    var WONMAP={'sot-m':'البوابةُ الوسيطةُ — مُغوَّرةٌ رجاليَّاً (السلسلةُ تعملُ ✓)','sot-f':'البوابةُ الوسيطةُ — طبيعيةٌ نسائيَّاً (السلسلةُ تعملُ ✓)','gtts-m':'جوجلُ مباشرةً — مُغوَّرةٌ رجاليَّاً (السلسلةُ تعملُ ✓)','gtts-f':'جوجلُ مباشرةً — طبيعيةٌ نسائيَّاً (السلسلةُ تعملُ ✓)','edge':'محركُ Edge العصبيُّ (السلسلةُ تعملُ ✓)','groq':'Groq (السلسلةُ تعملُ ✓)','gem':'Gemini (السلسلةُ تعملُ ✓)','device':'صوتُ جهازِكَ نطقَ فعلاً ✓ — الشبكيُّ محجوبٌ علىَ شبكتِكَ','-':'لمْ ينطقْ شيءٌ إطلاقًا — انظرْ للأسطرِ المعلَّمةِ ✗'};
     var h='<div style="font-weight:700;color:var(--gold);margin-bottom:6px">✦ بطاقةُ تشخيصِ الصوتِ — النتائجُ</div>'
       +add(isIOS||isAnd,'نوعُ الجهازِ والمتصفحِ',(isIOS?'آيفون':isAnd?'أندرويد':'حاسوب')+' — '+brk)
       +add(window.speechSynthesis?true:false,'محركُ جهازِكَ الصوتيُّ',window.speechSynthesis?'موجودٌ':'مفقودٌ كليًّا — WebView مقيَّدٌ')
@@ -11697,14 +11720,15 @@ function nrVoiceDiag(){
       +add(ctx.ar.length>0,'أصواتُ العربيةِ فيَ جهازِكَ',ctx.ar.length?ctx.ar.length+' — '+ctx.ar.slice(0,3).map(function(v){return v.name;}).join('، '):'لا شيءَ مُحمَّلاً فيَ لحظةِ الفحصِ')
       +add(ctx.dev!==''&&!/صمت|خطأ|استثناء/.test(ctx.dev),'نطقَ الجهازُ التجربةَ المسموعةَ',ctx.dev||'—');
     ctx.g.forEach(function(g){h+=add(g[1]==='',g[0],g[1]||'تعملُ ✓');});
-    h+=add(ctx.edge==='','محركُ Edge العصبيِّ',ctx.edge||'اتصلَ وجرَّبَ بنجاحٍ ✓')
+    h+=add(ctx.sot==='','البوابةُ الوسيطةُ (SoundOfText — تجاوزُ الحجبِ)',ctx.sot||'تعملُ ✓ — سيُبدَّلُ بها صوتُ جوجلَ المباشرِ')
+      +add(ctx.edge==='','محركُ Edge العصبيِّ',ctx.edge||'اتصلَ وجرَّبَ بنجاحٍ ✓')
       +add(ctx.won!=='-','المحركُ الفائزُ فيَ السلسلةِ الكاملةِ',WONMAP[ctx.won]||ctx.won)
       +'<div style="margin-top:9px;color:var(--muted)">صوِّرْ هذهِ البطاقةَ وأرسِلْها لي — بها أعرفُ أينَ يتعطَّلُ الصوتُ علىَ جهازكَ حصراً، فأعالجُ بدقةٍ دونَ تخمينٍ.</div>';
     nur(h,true);
     try{speechSynthesis.onvoiceschanged=null;}catch(_){}
   });}
 
-try{window.NRDBG=window.NRDBG||{};NRDBG.edgeTTS=nrEdgeTTS;NRDBG.gec=nrGEC;NRDBG.prem=nrSpeakPrem;NRDBG.gtts=nrGTTS;NRDBG.playSeq=nrPlaySeq;NRDBG.au=function(){return NR_AU;};NRDBG.stop=nrStopAll;NRDBG.diag=nrVoiceDiag;}catch(_){}
+try{window.NRDBG=window.NRDBG||{};NRDBG.edgeTTS=nrEdgeTTS;NRDBG.gec=nrGEC;NRDBG.prem=nrSpeakPrem;NRDBG.gtts=nrGTTS;NRDBG.playSeq=nrPlaySeq;NRDBG.au=function(){return NR_AU;};NRDBG.stop=nrStopAll;NRDBG.diag=nrVoiceDiag;NRDBG.sot=nrSOT;}catch(_){}
 
 function nrSpeak(txt,force){
   if(!TTS_ON)return;
@@ -11733,6 +11757,8 @@ function nrSpeakPrem(t){try{if(NR_LASTWON==='device'&&NR_TTSQ){nrSpeakDevice(t);
   function fb(){if(done)return;done=true;NR_WON=NR_LASTWON='device';try{if(!NR_DT){NR_DT=true;toast('الصوتُ الشبكيُّ محجوبٌ علىَ شبكتِكَ — أقرأُ بصوتِ جهازِكَ الفعّالِ');}}catch(_){}nrSpeakDevice(t);}
   function cache(u){if(NR_ACACHEK.length>14){var o2=NR_ACACHEK.shift();try{delete NR_ACACHE[o2];}catch(_){}}NR_ACACHE[ck]=u;NR_ACACHEK.push(ck);}
   var GP=[['tw-ob','translate.googleapis.com'],['tw-ob','translate.google.com'],['gtx','translate.googleapis.com'],['tw-ob','clients5.google.com'],['gtx','translate.google.com']],GI=0;
+  function sot(male){nrSOT(t,function(urls){if(done)return;done=true;nrPlaySeq(urls,t,male,'sot-'+(male?'m':'f'));},function(){gtts(male);},male);}
+  try{var LW=NR_LASTWON;if((LW==='sot-m'||LW==='sot-f')&&NR_TTSQ){sot(G==='f');return;}if((LW==='gtts-m'||LW==='gtts-f')&&NR_TTSQ){gtts(G==='f');return;}}catch(_){}
   function gtts(male){if(GI>=GP.length){edge();return;}var pr=GP[GI++];nrGTTS(t,function(urls){if(done)return;done=true;nrPlaySeq(urls,t,male);},function(){gtts(male);},male,pr[0],pr[1]);}
   function gemTTS(){var ac=new AbortController(),at=setTimeout(function(){try{ac.abort();}catch(_){}},7000);
     fetch(NR_K.gem.u+NR_K.gem.ttsg+':generateContent',{method:'POST',signal:ac.signal,
@@ -11752,12 +11778,12 @@ function nrSpeakPrem(t){try{if(NR_LASTWON==='device'&&NR_TTSQ){nrSpeakDevice(t);
   function edge(){nrEdgeTTS(t,G==='f'?'ar-SA-ZariyahNeural':'ar-SA-HamedNeural',function(u){if(done)return;done=true;NR_WON=NR_LASTWON='edge';cache(u);nrPlayUrl(u,null);},
     function(){if(KY.groq)groqTTS();else if(KY.gem)gemTTS();else fb();});}
   /* صوتٌ واحدٌ ثابتٌ: كلُّ محركٍ في السلسلةِ بجنسِ الإعدادِ نفسِهِ — لا تغيُّرَ بينَ رجلٍ وامرأةٍ */
-  if(G==='f'){gtts(false);}
-  else{gtts(true);}
+  if(G==='f'){sot(false);}
+  else{sot(true);}
   setTimeout(function(){if(!done){done=true;NR_WON=NR_LASTWON='device';try{if(!NR_DT){NR_DT=true;toast('أبطأتِ الشبكةُ — أقرأُ بصوتِ جهازِكَ الفعّالِ');}}catch(_){}nrSpeakDevice(t);}},6500);}
 var NR_ISIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(/Mac/.test(navigator.userAgent)&&'ontouchend' in document),NR_RSM=null;
 function nrBump(cb){if(!NR_ISIOS){cb();return;}
-  try{var a=new Audio(NR_SILWAV);a.volume=.6;a.onended=function(){setTimeout(cb,60);};var p=a.play();if(p&&p.catch)p.catch(function(){cb();});return;}catch(_){cb();}}
+  try{var a=new Audio(NR_SILWAV);a.volume=.3;a.onended=function(){setTimeout(cb,60);};var p=a.play();if(p&&p.catch)p.catch(function(){cb();});return;}catch(_){cb();}}
 function nrSpeakNext(){
   if(!window.speechSynthesis)return;
   if(NR_SPEAKQI>=NR_SPEAKQ.length){try{if(NR_RSM){clearInterval(NR_RSM);NR_RSM=null;}}catch(_){}try{ROOT.classList.remove('speak');}catch(_){}voiceState('idle');return;}
@@ -11770,14 +11796,14 @@ function nrSpeakNext(){
     else if(GG==='f'&&VG==='m'){u.pitch=1.15;}
     else{u.pitch=1;}
     NR_UTT.push(u);
-    u.onstart=function(){try{NR_WON=NR_LASTWON='device';}catch(_){}try{ROOT.classList.add('speak');}catch(_){}voiceState('speak');};
+    u.onstart=function(){try{u.__st=true;}catch(_){}try{NR_WON=NR_LASTWON='device';}catch(_){}try{ROOT.classList.add('speak');}catch(_){}voiceState('speak');};
     u.onend=function(){NR_UTT=NR_UTT.filter(function(x){return x!==u;});setTimeout(nrSpeakNext,25);};
     u.onerror=function(){NR_UTT=NR_UTT.filter(function(x){return x!==u;});NR_SPEAKQI=NR_SPEAKQ.length;try{ROOT.classList.remove('speak');}catch(_){}voiceState('idle');};
-    nrBump(function(){try{speechSynthesis.speak(u);if(NR_ISIOS){setTimeout(function(){try{speechSynthesis.pause();speechSynthesis.resume();}catch(_){}},280);if(!NR_RSM)NR_RSM=setInterval(function(){try{if(NR_UTT.length)speechSynthesis.resume();}catch(_){}},4000);}}catch(_){}});
+    nrBump(function(){try{speechSynthesis.speak(u);if(NR_ISIOS){setTimeout(function(){try{speechSynthesis.pause();speechSynthesis.resume();}catch(_){}},280);if(!NR_RSM)NR_RSM=setInterval(function(){try{if(NR_UTT.length)speechSynthesis.resume();}catch(_){}},4000);setTimeout(function(){if(!u.__st&&NR_UTT.indexOf(u)>=0){try{speechSynthesis.cancel();}catch(_){}setTimeout(function(){try{speechSynthesis.speak(u);}catch(_){}},140);}},1300);}}catch(_){}});
   }catch(_){try{ROOT.classList.remove('speak');}catch(__){}voiceState('idle');}}
-var NR_SILWAV='data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YZABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+var NR_SILWAV='data:audio/wav;base64,UklGRoQEAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YWAEAAAAAAkAJABEAFwAXgBDAAoAu/9n/yL/Af8T/13/1/9sAAABcgGlAYYBEwFcAID/qf4E/rf92f1t/l3/fwCdAXwC7ALPAiEC/QCX/zD+Ef12/IX8RP2W/j8A8AFVAyMEKgRiA+gBAAAE/lX8Tfsl++77iP2t//QB8AM5BYoFygQXA7sAMf7++476J/re+o/85/51AbwDTQXcBU0FvAN1Aef+j/ze+if6jvr++zH+uwAjA/IE0AWSBUUEKAKi/y79Q/s/+lT6ffuC/QAAfgKDBKwFwQW9BNICXgDY/bv7bvow+g773fxF/88BAgRyBdkFIgVxAxkBi/5E/LP6JPqz+kT8i/4ZAXEDIgXZBXIFAgTPAUX/3fwO+zD6bvq7+9j9XgDSAr0EwQWsBYMEfgIAAIL9fftU+j/6Q/su/aL/KAJFBJIF0AXyBCMDuwAx/v77jvon+t76j/zn/nUBvANNBdwFTQW8A3UB5/6P/N76J/qO+v77Mf67ACMD8gTQBZIFRQQoAqL/Lv1D+z/6VPp9+4L9AAB+AoMErAXBBb0E0gJeANj9u/tu+jD6Dvvd/EX/zwECBHIF2QUiBXEDGQGL/kT8s/ok+rP6RPyL/hkBcQMiBdkFcgUCBM8BRf/d/A77MPpu+rv72P1eANICvQTBBawFgwR+AgAAgv19+1T6P/pD+y79ov8oAkUEkgXQBfIEIwO7ADH+/vuO+if63vqP/Of+dQG8A00F3AVNBbwDdQHn/o/83von+o76/vsx/rsAIwPyBNAFkgVFBCgCov8u/UP7P/pU+n37gv0AAH4CgwSsBcEFvQTSAl4A2P27+276MPoO+938Rf/PAQIEcgXZBSIFcQMZAYv+RPyz+iT6s/pE/Iv+GQFxAyIF2QVyBQIEzwFF/938Dvsw+m76u/vY/V4A0gK9BMEFrAWDBH4CAACC/X37VPo/+kP7Lv2i/ygCRQSSBdAF8gQjA7sAMf7++476J/re+o/85/51AbwDTQXcBU0FvAN1Aef+j/ze+if6jvr++zH+uwAjA/IE0AWSBUUEKAKi/y79Q/s/+lT6ffuC/QAAfgKDBKwFwQW9BNICXgDY/bv7bvow+g773fxF/88BAgRyBdkFIgVxAxkBi/5E/LP6JPqz+kT8i/4ZAXEDIgXZBXIFAgTPAUX/3fwO+zD6bvrE++L9WwC6AooEdwVYBTYETgIAALz98Pvx+uv62/uO/bD/1QGYA6QEywQKBIkClgCS/tz8yPuF+xz8a/0w/xEBtQLMAyYEtgOVAv4AQ/+1/Z/8M/yC/Hb93/5zAOgB9wJwA0ADdAI4Acz/c/5v/e/8Bv2r/bz+AAA6AS4CsgKvAiwCRQEpABH/MP6u/aH9Bv7G/rj/rQB4AfMBCwLBASUBWwCK/9r+af5L/oD++v6d/0gA3AA9AV0BOQHeAGAA2/9m/xj//P4T/1P/rv8NAGAAlwCrAJ0AcwA6AAAA0f+z/6z/t//O/+j//v8JAAkA';
 /* فتحُ قفلِ الصوتِ علىَ iOS: أولُ لمسةٍ بشريةٍ تُصغي الصوتَ للعملِ لاحقًا */
-document.addEventListener('click',function(){if(!NR_UNLOCKED){NR_UNLOCKED=true;try{var uu=new SpeechSynthesisUtterance(' ');uu.volume=.55;speechSynthesis.speak(uu);setTimeout(function(){try{speechSynthesis.cancel();}catch(_){}},450);}catch(_){}try{var au=new Audio(NR_SILWAV);au.volume=.6;au.addEventListener('playing',function(){NR_UNLOCK_OK=true;});au.play().catch(function(){});}catch(_){}}},true);
+document.addEventListener('click',function(){if(!NR_UNLOCKED){NR_UNLOCKED=true;try{var uu=new SpeechSynthesisUtterance('،');uu.volume=.6;speechSynthesis.speak(uu);setTimeout(function(){try{speechSynthesis.cancel();}catch(_){}},800);}catch(_){}try{var au=new Audio(NR_SILWAV);au.volume=.35;au.addEventListener('playing',function(){NR_UNLOCK_OK=true;});au.play().catch(function(){});}catch(_){}}},true);
 var rec=null,recOn=false;
 function nrMic(){
   var MB=$('nrmic'),TB2=$('nrvtalk');
