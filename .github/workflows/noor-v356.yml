@@ -1,0 +1,77 @@
+name: "v3.56.0 — الدقّةُ القاطعةُ والتصميمُ الحواريُّ"
+
+on:
+  push:
+    paths:
+      - '.github/workflows/noor-v356.yml'
+      - 'patches/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noor-v356
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: "حماية: تخطَّ إن كان مطبَّقاً مسبقاً"
+        id: guard
+        run: |
+          if grep -q 'nrDesignFlow' index.html; then
+            echo 'v3.56.0 مطبَّقٌ مسبقاً — تخطٍّ'
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: "تطبيق تعديلات v3.56.0"
+        if: steps.guard.outputs.skip == 'false'
+        run: python3 patches/apply_v356.py
+
+      - name: "تحقُّقُ البصمةِ (لا تحريرَ عندَ أيِّ خلافٍ)"
+        if: steps.guard.outputs.skip == 'false'
+        run: |
+          GOT=$(sha256sum index.html | cut -d' ' -f1)
+          EXPECTED="85e388c57331b7a579ba915a1339c589204931c3cf716768d991f9666567d440"
+          echo "got:      $GOT"
+          echo "expected: $EXPECTED"
+          if [ "$GOT" != "$EXPECTED" ]; then
+            echo 'البصمةُ غيرُ مطابقةٍ — إيقافٌ بلا تحريرٍ إطلاقاً'
+            exit 1
+          fi
+
+      - name: "فحصُ سلامةِ الجافاسكربت"
+        if: steps.guard.outputs.skip == 'false'
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, sys
+          html = open('index.html', encoding='utf-8').read()
+          bad = 0
+          for i, s in enumerate(re.findall(r'<script[^>]*>([\s\S]*?)</script>', html)):
+              if not s.strip():
+                  continue
+              p = '/tmp/s%d.js' % i
+              open(p, 'w', encoding='utf-8').write(s)
+              r = subprocess.run(['node', '--check', p], capture_output=True, text=True)
+              if r.returncode != 0:
+                  bad += 1
+                  print('block %d FAIL:' % i, r.stderr[:800])
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: "تحريرٌ ونشرٌ"
+        if: steps.guard.outputs.skip == 'false'
+        run: |
+          git config user.name "mouradalhaj"
+          git config user.email "334421217+mouradalhaj@users.noreply.github.com"
+          git add index.html sw.js
+          git commit -m "v3.56.0 — الدقّةُ القاطعةُ: آياتٌ موثَّقةٌ منَ المصحفِ معَ شبكةِ أمانٍ قاطعةٍ + التصميمُ الحواريُّ البسيطُ داخلَ الحوارِ"
+          git push
