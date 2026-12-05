@@ -100,15 +100,18 @@ rep('<div class="body"><b>v3.56.0</b>',
 
 save('index.html', s)
 
-# ─── sw.js: ترقيةُ اسمِ الكاشِ ───
+# ─── sw.js: ترقيةُ اسمِ الكاشِ (مقاومٌ للتكرارِ) ───
 sw = load('sw.js')
 OLD_SW = "const CACHE = 'noor-v3.16.0';"
 NEW_SW = "const CACHE = 'noor-v3.17.0';"
-if sw.count(OLD_SW) != 1:
-    print('FAIL [sw.js]: وجدتُ %d' % sw.count(OLD_SW)); sys.exit(1)
-sw = sw.replace(OLD_SW, NEW_SW, 1)
-save('sw.js', sw)
-print('OK   [sw.js الكاش]')
+if sw.count(OLD_SW) == 1:
+    sw = sw.replace(OLD_SW, NEW_SW, 1)
+    save('sw.js', sw)
+    print('OK   [sw.js الكاش]')
+elif sw.count(NEW_SW) == 1:
+    print('OK   [sw.js الكاشُ محدَّثٌ مسبقاً — تخطٍّ]')
+else:
+    print('FAIL [sw.js]: لا اسمَ كاشٍ معروفٍ'); sys.exit(1)
 
 h = hashlib.sha256(s.encode('utf-8')).hexdigest()
 print('SHA256 index.html:', h)
