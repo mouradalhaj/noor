@@ -4,7 +4,7 @@
      والنسخة المخزنة تُستخدم فقط عند انقطاع الاتصال.
    - الموارد الأخرى (الخطوط وغيرها): الكاش أولًا مع تحديث في الخلفية (stale-while-revalidate).
    من v3.6.0: يُسمّى الكاش باسم الإصدار مع كل تحديث، وعند التفعيل يُنقّى تلقائيًا كلُّ كاشٍ قديم فلا يثقل ذاكرة الأجهزة. */
-const CACHE = 'noor-v3.18.0';
+const CACHE = 'noor-v3.19.0';
 const CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
